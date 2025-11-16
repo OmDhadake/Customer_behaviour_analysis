@@ -21,4 +21,4 @@ A Power BI dashboard that visually represents customer trends including category
 
 ✔ 3. Python Notebook (Data Handling)
 
-data_handling_in_python.ipynb includes data handling performed in Python such as basic processing, cleaning, or exploratory analysis (based on your provided file).
+data_handling_in_python.ipynb includes data handling performed in Python such as basic processing, cleaning, or exploratory analysis.
